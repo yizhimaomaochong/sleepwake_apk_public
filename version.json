@@ -1,9 +1,9 @@
 {
-  "versionName": "0.1.2",
-  "versionCode": 3,
-  "releaseTag": "v0.1.2",
+  "versionName": "1.0.1",
+  "versionCode": 8,
+  "releaseTag": "v1.0.1",
   "publicRepository": "yizhimaomaochong/sleepwake_apk_public",
   "apkFile": "sleepwake.apk",
-  "apkSha256": "9c616772863218b658cddf159e1f5fcf765f38e384ca3cdd41438931dc9cb84c",
-  "notes": "增加应用内检查更新；下载并校验新版 APK 后，交由安卓系统确认覆盖安装。"
+  "apkSha256": "1747991329c0b52bccdbaa0867b61e43bb529d97503dfcb2ba9b100deed9de4a",
+  "notes": "修复桌面组件昼夜切换掉帧及圆角异色色块，保持1.8秒过渡并缩小安装包。"
 }
