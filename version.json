@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 10,
-  "releaseTag": "v1.0.3",
+  "versionName": "1.0.4",
+  "versionCode": 11,
+  "releaseTag": "v1.0.4",
   "publicRepository": "yizhimaomaochong/sleepwake_apk_public",
   "apkFile": "sleepwake.apk",
-  "apkSha256": "a8f95ea2b165a33f8e30caa93eefb6ee68c3288baff13dc1567621d375e22014",
-  "notes": "调整 3×2 桌面组件昼夜切换：移除四角透明缺口和重复渐层，取消中途刷新，保留 1.8 秒动效。请在手机上复测流畅度。1.0.0/1.0.1 请手动下载 APK 覆盖安装一次。"
+  "apkSha256": "977c86bf8ab52688aa5022af4d2e83197da67507fa28041fc008a6f8df3491ae",
+  "notes": "3×2 桌面组件的早睡／早起按钮底色和文案现在跟随 1.8 秒昼夜画面渐变；文案变化时先淡出再淡入。请在手机上复测流畅度。1.0.0/1.0.1 请手动下载 APK 覆盖安装一次。"
 }
